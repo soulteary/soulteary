@@ -19,6 +19,9 @@ jobs:
 
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # Re-runs keep the original event SHA, so fetch the current branch tip.
+          ref: ${{ github.ref }}
 
       - name: Generate stats card
         uses:  soulteary/github-readme-stats-action@4591ae293d27995fd258b4ec253a7311cb2522b4 # v1.3.0
