@@ -1,0 +1,99 @@
+# https://github.com/marketplace/actions/github-readme-stats-action?version=v1.1.0
+
+name: Update README cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Runs once daily at midnight
+  workflow_dispatch:
+
+permissions: 
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # Re-runs keep the original event SHA, so fetch the current branch tip.
+          ref: ${{ github.ref }}
+
+      - name: Generate stats card
+        uses:  soulteary/github-readme-stats-action@4591ae293d27995fd258b4ec253a7311cb2522b4 # v1.3.0
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&theme=gruvbox&show_icons=true&cache_seconds=7200&hide=prs,issues
+          path: .github/profile/generated/stats.svg
+          token: ${{ secrets.STATS_TOKEN }}
+
+      - name: Generate trophy card
+        uses: soulteary/github-profile-trophy-action@125fa2a58eb7feac88ee09c9fd4acad45c7c6987 # v1.3.0
+        with:
+          options: 'username=${{ github.repository_owner }}&theme=gruvbox&column=7&margin-w=15&margin-h=15&title=AllSuperRank,MultiLanguage,Stars,Commits,Follower,Issues,PullRequest&show_icons=true'
+          path: .github/profile/generated/trophy.svg
+          token: ${{ secrets.STATS_TOKEN }}
+  
+      - name: Validate generated cards
+        shell: python3 {0}
+        run: |
+          import re
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+
+          profile = Path(".github/profile")
+          ns = {"s": "http://www.w3.org/2000/svg"}
+
+          def generated_svg(name):
+              path = profile / "generated" / name
+              try:
+                  root = ET.parse(path).getroot()
+              except (OSError, ET.ParseError) as error:
+                  raise SystemExit(f"{path}: {error}")
+              if root.tag != "{http://www.w3.org/2000/svg}svg":
+                  raise SystemExit(f"{path}: expected an SVG document")
+              return root
+
+          stats = generated_svg("stats.svg")
+          error = stats.find(".//s:text[@data-testid='message']", ns)
+          if error is not None:
+              message = " ".join(" ".join(error.itertext()).split())
+              raise SystemExit(f"stats.svg: generator returned an error: {message[:240]}")
+          for field in ("stars", "commits", "contribs"):
+              value = stats.findtext(f".//s:text[@data-testid='{field}']", namespaces=ns)
+              if not (value or "").strip():
+                  raise SystemExit(f"stats.svg: missing statistic '{field}'")
+
+          def trophy_score(root, title):
+              for label in root.findall(f"s:svg[s:text='{title}']/s:text", ns):
+                  score = (label.text or "").strip()
+                  if re.fullmatch(r"\d+(?:\.\d+)?k?pt", score):
+                      return score
+
+          trophy = generated_svg("trophy.svg")
+          for title in ("Stars", "Commits", "Followers", "Issues", "PullRequest"):
+              score = trophy_score(trophy, title)
+              if not score:
+                  raise SystemExit(f"trophy.svg: missing score for '{title}'")
+              # The renderer can turn failed Issues or PullRequest queries into 0pt.
+              if title in ("Issues", "PullRequest") and score == "0pt":
+                  try:
+                      previous = ET.parse(profile / "trophy.svg").getroot()
+                  except (FileNotFoundError, ET.ParseError):
+                      continue
+                  if trophy_score(previous, title) not in (None, "0pt"):
+                      raise SystemExit(f"trophy.svg: '{title}' unexpectedly dropped to 0pt")
+
+      - name: Commit cards
+        run: |
+          mv .github/profile/generated/{stats,trophy}.svg .github/profile/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/profile/stats.svg .github/profile/trophy.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update README cards"
+          git push

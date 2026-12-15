@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="110" viewBox="0 0 110 110" role="img">
+  <title>Kotlin</title>
+  <desc>Multiplatform</desc>
+  <rect x="0.5" y="0.5" width="109" height="109" rx="4.5" fill="#282828" stroke="#e1e4e8"/>
+  <g transform="translate(3 3) scale(.78 .92)">
+    <g fill="#689d6a">
+      <path d="M25 73C16 69 10 60 10 47C12 60 17 68 25 73Z"/>
+      <path d="M11 55Q5 52 6 45Q12 49 11 55ZM13 61Q6 59 5 53Q12 54 13 61ZM17 67Q10 67 7 61Q14 61 17 67ZM23 72Q15 73 11 68Q18 66 23 72ZM31 75Q24 79 18 74Q25 71 31 75Z"/>
+      <path d="M12 55Q10 48 15 44Q17 50 12 55ZM15 62Q12 55 18 51Q19 58 15 62ZM19 67Q15 61 20 57Q23 62 19 67ZM25 71Q19 67 23 62Q27 65 25 71ZM32 74Q25 72 28 66Q32 69 32 74Z"/>
+    </g>
+  </g>
+  <g transform="translate(110 0) scale(-1 1)">
+    <g transform="translate(3 3) scale(.78 .92)">
+      <g fill="#689d6a">
+        <path d="M25 73C16 69 10 60 10 47C12 60 17 68 25 73Z"/>
+        <path d="M11 55Q5 52 6 45Q12 49 11 55ZM13 61Q6 59 5 53Q12 54 13 61ZM17 67Q10 67 7 61Q14 61 17 67ZM23 72Q15 73 11 68Q18 66 23 72ZM31 75Q24 79 18 74Q25 71 31 75Z"/>
+        <path d="M12 55Q10 48 15 44Q17 50 12 55ZM15 62Q12 55 18 51Q19 58 15 62ZM19 67Q15 61 20 57Q23 62 19 67ZM25 71Q19 67 23 62Q27 65 25 71ZM32 74Q25 72 28 66Q32 69 32 74Z"/>
+      </g>
+    </g>
+  </g>
+  <path transform="translate(91 37)" fill="#fabd2f" d="M-1-4H1V-2H2V-1H4V1H2V2H1V4H-1V2H-2V1H-4V-1H-2V-2H-1Z"/>
+  <path transform="translate(19 33)" fill="#fabd2f" d="M-1-4H1V-2H2V-1H4V1H2V2H1V4H-1V2H-2V1H-4V-1H-2V-2H-1Z"/>
+  <g id="kotlin-icon" transform="translate(27 21) scale(2)" shape-rendering="crispEdges">
+    <path fill="#1d2021" d="M3 2h22v1h-22zM2 3h1v22h-1zM25 3h1v1h-1zM24 4h1v1h-1zM23 5h1v1h-1zM22 6h1v1h-1zM21 7h1v1h-1zM20 8h1v1h-1zM19 9h1v1h-1zM18 10h1v1h-1zM17 11h1v1h-1zM16 12h1v1h-1zM15 13h1v2h-1zM16 15h1v1h-1zM17 16h1v1h-1zM18 17h1v1h-1zM19 18h1v1h-1zM20 19h1v1h-1zM21 20h1v1h-1zM22 21h1v1h-1zM23 22h1v1h-1zM24 23h1v1h-1zM25 24h1v1h-1zM3 25h22v1h-22z"/>
+    <path fill="#f9efc3" d="M3 3h2v1h-2zM3 4h1v1h-1z"/>
+    <path fill="#c5e3df" d="M5 3h9v1h-9z"/>
+    <path fill="#fda582" d="M14 3h5v1h-5z"/>
+    <path fill="#ffd08a" d="M19 3h6v1h-6z"/>
+    <path fill="#84b8d0" d="M4 4h2v1h-2zM4 5h1v1h-1z"/>
+    <path fill="#6994ba" d="M6 4h4v1h-4zM5 5h4v1h-4zM4 6h4v1h-4zM4 7h3v1h-3zM4 8h2v1h-2zM4 9h1v1h-1z"/>
+    <path fill="#6180a5" d="M10 4h3v1h-3zM9 5h3v1h-3zM8 6h3v1h-3zM7 7h3v1h-3zM6 8h3v1h-3zM5 9h3v1h-3zM4 10h3v1h-3zM4 11h2v1h-2zM4 12h1v1h-1z"/>
+    <path fill="#df6866" d="M13 4h1v1h-1zM12 5h3v1h-3zM11 6h5v1h-5zM12 7h5v1h-5zM13 8h5v1h-5zM14 9h4v1h-4zM15 10h2v1h-2z"/>
+    <path fill="#ee8351" d="M14 4h5v1h-5zM15 5h5v1h-5zM16 6h5v1h-5zM17 7h3v1h-3zM18 8h1v1h-1z"/>
+    <path fill="#feaa52" d="M19 4h4v1h-4zM20 5h2v1h-2z"/>
+    <path fill="#cb5c44" d="M23 4h1v1h-1zM22 5h1v1h-1zM21 6h1v1h-1zM20 7h1v1h-1zM19 8h1v1h-1z"/>
+    <path fill="#a1d3db" d="M3 5h1v9h-1z"/>
+    <path fill="#c6688c" d="M10 7h2v1h-2zM9 8h4v1h-4zM9 9h5v1h-5zM10 10h5v1h-5zM11 11h5v1h-5zM12 12h3v1h-3zM13 13h1v1h-1z"/>
+    <path fill="#ad6aa3" d="M8 9h1v1h-1zM7 10h3v1h-3zM6 11h5v1h-5zM6 12h6v1h-6zM7 13h6v1h-6zM8 14h6v1h-6zM9 15h4v1h-4zM10 16h2v1h-2z"/>
+    <path fill="#a54969" d="M18 9h1v1h-1zM17 10h1v1h-1zM16 11h1v1h-1zM15 12h1v1h-1zM14 13h1v1h-1z"/>
+    <path fill="#9979bb" d="M5 12h1v1h-1zM4 13h3v1h-3zM4 14h4v1h-4zM4 15h5v1h-5zM4 16h6v1h-6zM5 17h6v1h-6zM6 18h4v1h-4zM7 19h2v1h-2z"/>
+    <path fill="#c6aedf" d="M3 14h1v10h-1z"/>
+    <path fill="#775083" d="M14 14h1v1h-1zM15 15h1v1h-1zM16 16h1v1h-1zM17 17h1v1h-1zM18 18h1v1h-1zM19 19h1v1h-1zM20 20h1v1h-1zM21 21h1v1h-1zM22 22h1v1h-1zM23 23h1v1h-1z"/>
+    <path fill="#b690cd" d="M13 15h1v1h-1zM12 16h1v1h-1zM11 17h1v1h-1zM10 18h1v1h-1zM9 19h1v1h-1zM8 20h1v1h-1zM7 21h1v1h-1zM6 22h1v1h-1zM5 23h1v1h-1z"/>
+    <path fill="#956fae" d="M14 15h1v1h-1zM13 16h3v1h-3zM12 17h5v1h-5zM11 18h7v1h-7z"/>
+    <path fill="#9283bf" d="M4 17h1v1h-1zM4 18h2v1h-2zM4 19h3v1h-3zM4 20h4v1h-4zM4 21h3v1h-3zM4 22h2v1h-2zM4 23h1v1h-1z"/>
+    <path fill="#8262a6" d="M10 19h9v1h-9zM9 20h11v1h-11zM8 21h13v1h-13zM7 22h15v1h-15z"/>
+    <path fill="#77549a" d="M6 23h17v1h-17z"/>
+    <path fill="#5b426e" d="M3 24h22v1h-22z"/>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">
+    <text x="55" y="18" font-size="13" fill="#ebdbb2">Kotlin</text>
+    <text x="55" y="90" font-size="11" fill="#98971a">Multiplatform</text>
+  </g>
+  <rect x="15" y="101" width="80" height="3.2" rx="1" fill="#fabd26"/>
+</svg>

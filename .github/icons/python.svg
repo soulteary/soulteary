@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="110" viewBox="0 0 110 110" role="img">
+  <title>Python</title>
+  <desc>AI &amp; Data</desc>
+  <rect x="0.5" y="0.5" width="109" height="109" rx="4.5" fill="#282828" stroke="#e1e4e8"/>
+  <g transform="translate(3 3) scale(.78 .92)">
+    <g fill="#689d6a">
+      <path d="M25 73C16 69 10 60 10 47C12 60 17 68 25 73Z"/>
+      <path d="M11 55Q5 52 6 45Q12 49 11 55ZM13 61Q6 59 5 53Q12 54 13 61ZM17 67Q10 67 7 61Q14 61 17 67ZM23 72Q15 73 11 68Q18 66 23 72ZM31 75Q24 79 18 74Q25 71 31 75Z"/>
+      <path d="M12 55Q10 48 15 44Q17 50 12 55ZM15 62Q12 55 18 51Q19 58 15 62ZM19 67Q15 61 20 57Q23 62 19 67ZM25 71Q19 67 23 62Q27 65 25 71ZM32 74Q25 72 28 66Q32 69 32 74Z"/>
+    </g>
+  </g>
+  <g transform="translate(110 0) scale(-1 1)">
+    <g transform="translate(3 3) scale(.78 .92)">
+      <g fill="#689d6a">
+        <path d="M25 73C16 69 10 60 10 47C12 60 17 68 25 73Z"/>
+        <path d="M11 55Q5 52 6 45Q12 49 11 55ZM13 61Q6 59 5 53Q12 54 13 61ZM17 67Q10 67 7 61Q14 61 17 67ZM23 72Q15 73 11 68Q18 66 23 72ZM31 75Q24 79 18 74Q25 71 31 75Z"/>
+        <path d="M12 55Q10 48 15 44Q17 50 12 55ZM15 62Q12 55 18 51Q19 58 15 62ZM19 67Q15 61 20 57Q23 62 19 67ZM25 71Q19 67 23 62Q27 65 25 71ZM32 74Q25 72 28 66Q32 69 32 74Z"/>
+      </g>
+    </g>
+  </g>
+  <path transform="translate(91 37)" fill="#fabd2f" d="M-1-4H1V-2H2V-1H4V1H2V2H1V4H-1V2H-2V1H-4V-1H-2V-2H-1Z"/>
+  <path transform="translate(19 33)" fill="#fabd2f" d="M-1-4H1V-2H2V-1H4V1H2V2H1V4H-1V2H-2V1H-4V-1H-2V-2H-1Z"/>
+  <g id="python-icon" transform="translate(27 21) scale(2)" shape-rendering="crispEdges">
+    <path fill="#1d2021" d="M11 1h6v1h-6zM9 2h2v1h-2zM17 2h2v1h-2zM8 3h1v1h-1zM19 3h1v1h-1zM7 4h1v4h-1zM20 4h1v2h-1zM11 5h1v1h-1zM10 6h2v1h-2zM20 6h3v1h-3zM20 7h1v4h-1zM23 7h1v1h-1zM5 8h9v1h-9zM24 8h1v1h-1zM4 9h1v1h-1zM25 9h1v2h-1zM3 10h1v1h-1zM2 11h1v2h-1zM19 11h1v1h-1zM26 11h1v4h-1zM18 12h1v1h-1zM1 13h1v4h-1zM10 13h8v1h-8zM9 14h1v1h-1zM8 15h2v1h-2zM25 15h1v2h-1zM7 16h1v5h-1zM2 17h1v2h-1zM24 17h1v1h-1zM23 18h1v1h-1zM3 19h1v1h-1zM14 19h9v1h-9zM4 20h1v1h-1zM20 20h1v4h-1zM5 21h3v1h-3zM17 21h1v1h-1zM7 22h1v2h-1zM16 22h2v1h-2zM8 24h1v1h-1zM19 24h1v1h-1zM9 25h2v1h-2zM17 25h2v1h-2zM11 26h6v1h-6z"/>
+    <path fill="#def0dc" d="M11 2h6v1h-6zM9 3h2v1h-2zM8 4h1v2h-1zM5 9h2v1h-2zM4 10h1v1h-1zM3 11h1v1h-1z"/>
+    <path fill="#a8d7cf" d="M11 3h7v1h-7zM8 6h1v2h-1zM14 8h1v1h-1zM7 9h7v1h-7zM3 12h1v1h-1zM2 13h1v4h-1zM3 17h1v2h-1zM4 19h1v1h-1z"/>
+    <path fill="#458588" d="M18 3h1v1h-1zM19 4h1v4h-1zM18 8h2v2h-2zM18 10h1v1h-1zM17 11h2v1h-2zM9 12h9v1h-9zM6 16h1v4h-1z"/>
+    <path fill="#76afb0" d="M9 4h10v1h-10zM9 5h1v2h-1zM12 5h7v2h-7zM9 7h10v1h-10zM15 8h3v1h-3zM14 9h4v1h-4zM5 10h13v1h-13zM4 11h13v1h-13zM4 12h5v1h-5zM3 13h6v1h-6zM3 14h5v1h-5zM3 15h4v1h-4zM3 16h3v1h-3zM4 17h2v2h-2zM5 19h1v1h-1z"/>
+    <path fill="#fbf1c7" d="M10 5h1v1h-1zM16 21h1v1h-1z"/>
+    <path fill="#cd741e" d="M21 7h2v1h-2zM20 11h1v1h-1zM19 12h2v1h-2zM18 13h2v1h-2zM17 14h2v1h-2z"/>
+    <path fill="#e59925" d="M21 8h1v4h-1zM10 15h9v1h-9zM8 16h3v1h-3zM8 17h2v3h-2zM8 20h1v4h-1zM9 24h1v1h-1z"/>
+    <path fill="#fabd2f" d="M22 8h1v1h-1zM22 9h2v2h-2zM22 11h3v1h-3zM21 12h4v1h-4zM20 13h5v1h-5zM19 14h6v1h-6zM19 15h5v1h-5zM11 16h13v1h-13zM10 17h13v1h-13zM10 18h4v1h-4zM10 19h3v1h-3zM9 20h10v1h-10zM9 21h7v2h-7zM18 21h1v2h-1zM9 23h10v1h-10z"/>
+    <path fill="#fdd978" d="M23 8h1v1h-1zM24 9h1v2h-1zM25 11h1v4h-1zM10 14h7v1h-7zM24 15h1v1h-1zM14 18h7v1h-7zM13 19h1v1h-1zM19 20h1v2h-1zM10 24h7v1h-7z"/>
+    <path fill="#30596d" d="M19 10h1v1h-1zM9 13h1v1h-1zM8 14h1v1h-1zM7 15h1v1h-1zM5 20h2v1h-2z"/>
+    <path fill="#ffe9a0" d="M24 16h1v1h-1zM23 17h1v1h-1zM21 18h2v1h-2zM19 22h1v2h-1zM17 24h2v1h-2zM11 25h6v1h-6z"/>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">
+    <text x="55" y="18" font-size="13" fill="#ebdbb2">Python</text>
+    <text x="55" y="90" font-size="11" fill="#98971a">AI &amp; Data</text>
+  </g>
+  <rect x="15" y="101" width="80" height="3.2" rx="1" fill="#fabd26"/>
+</svg>

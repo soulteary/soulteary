@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="110" viewBox="0 0 110 110" role="img">
+  <title>Bash</title>
+  <desc>Automation</desc>
+  <rect x="0.5" y="0.5" width="109" height="109" rx="4.5" fill="#282828" stroke="#e1e4e8"/>
+  <g transform="translate(3 3) scale(.78 .92)">
+    <g fill="#689d6a">
+      <path d="M25 73C16 69 10 60 10 47C12 60 17 68 25 73Z"/>
+      <path d="M11 55Q5 52 6 45Q12 49 11 55ZM13 61Q6 59 5 53Q12 54 13 61ZM17 67Q10 67 7 61Q14 61 17 67ZM23 72Q15 73 11 68Q18 66 23 72ZM31 75Q24 79 18 74Q25 71 31 75Z"/>
+      <path d="M12 55Q10 48 15 44Q17 50 12 55ZM15 62Q12 55 18 51Q19 58 15 62ZM19 67Q15 61 20 57Q23 62 19 67ZM25 71Q19 67 23 62Q27 65 25 71ZM32 74Q25 72 28 66Q32 69 32 74Z"/>
+    </g>
+  </g>
+  <g transform="translate(110 0) scale(-1 1)">
+    <g transform="translate(3 3) scale(.78 .92)">
+      <g fill="#689d6a">
+        <path d="M25 73C16 69 10 60 10 47C12 60 17 68 25 73Z"/>
+        <path d="M11 55Q5 52 6 45Q12 49 11 55ZM13 61Q6 59 5 53Q12 54 13 61ZM17 67Q10 67 7 61Q14 61 17 67ZM23 72Q15 73 11 68Q18 66 23 72ZM31 75Q24 79 18 74Q25 71 31 75Z"/>
+        <path d="M12 55Q10 48 15 44Q17 50 12 55ZM15 62Q12 55 18 51Q19 58 15 62ZM19 67Q15 61 20 57Q23 62 19 67ZM25 71Q19 67 23 62Q27 65 25 71ZM32 74Q25 72 28 66Q32 69 32 74Z"/>
+      </g>
+    </g>
+  </g>
+  <path transform="translate(19 37)" fill="#fabd2f" d="M-1-4H1V-2H2V-1H4V1H2V2H1V4H-1V2H-2V1H-4V-1H-2V-2H-1Z"/>
+  <path transform="translate(91 33)" fill="#fabd2f" d="M-1-4H1V-2H2V-1H4V1H2V2H1V4H-1V2H-2V1H-4V-1H-2V-2H-1Z"/>
+  <g id="gnubash-icon" transform="translate(27 21) scale(2)" shape-rendering="crispEdges">
+    <path fill="#1d2021" d="M3 3h22v1h-22zM2 4h1v1h-1zM25 4h1v1h-1zM1 5h1v15h-1zM26 5h1v15h-1zM4 7h2v1h-2zM22 7h2v1h-2zM4 8h1v8h-1zM23 8h1v8h-1zM4 16h2v1h-2zM22 16h2v1h-2zM5 17h18v1h-18zM2 20h1v1h-1zM25 20h1v1h-1zM3 21h7v1h-7zM18 21h7v1h-7zM7 22h3v1h-3zM18 22h3v1h-3zM6 23h1v2h-1zM21 23h1v2h-1zM7 25h14v1h-14z"/>
+    <path fill="#fbf1c7" d="M3 4h17v1h-17zM2 5h22v1h-22z"/>
+    <path fill="#ebdbb2" d="M20 4h5v1h-5zM2 6h2v12h-2zM7 23h13v1h-13z"/>
+    <path fill="#837766" d="M24 5h2v14h-2zM3 20h20v1h-20zM10 22h7v1h-7z"/>
+    <path fill="#ada28d" d="M4 6h1v1h-1zM23 6h1v1h-1zM4 17h1v1h-1zM23 17h1v1h-1zM2 19h3v1h-3zM11 19h9v1h-9zM7 24h12v1h-12z"/>
+    <path fill="#665c54" d="M5 6h18v1h-18zM5 19h6v1h-6zM23 19h3v1h-3zM23 20h2v1h-2zM10 21h8v1h-8zM17 22h1v1h-1zM20 23h1v1h-1zM19 24h2v1h-2z"/>
+    <path fill="#355248" d="M6 7h8v1h-8z"/>
+    <path fill="#263931" d="M14 7h8v1h-8zM7 8h1v2h-1zM10 8h13v1h-13zM11 9h12v1h-12zM7 10h2v1h-2zM12 10h11v1h-11zM7 11h3v2h-3zM13 11h10v2h-10zM7 13h2v1h-2zM12 13h2v1h-2zM20 13h3v2h-3zM7 14h1v1h-1zM11 14h3v1h-3z"/>
+    <path fill="#2c483f" d="M5 8h2v7h-2z"/>
+    <path fill="#e2eda3" d="M8 8h2v1h-2zM10 9h1v1h-1zM11 10h1v1h-1zM12 11h1v1h-1zM14 13h6v1h-6z"/>
+    <path fill="#689d6a" d="M8 9h1v1h-1zM9 10h1v1h-1zM10 11h1v1h-1zM12 12h1v1h-1zM11 13h1v1h-1zM10 14h1v1h-1zM8 15h2v1h-2zM14 15h6v1h-6zM22 19h1v1h-1z"/>
+    <path fill="#b8da78" d="M9 9h1v1h-1zM10 10h1v1h-1zM11 11h1v1h-1zM10 12h2v1h-2zM9 13h2v1h-2zM8 14h2v1h-2zM14 14h6v1h-6zM20 19h2v1h-2z"/>
+    <path fill="#20342f" d="M5 15h3v1h-3zM10 15h4v1h-4zM20 15h3v1h-3zM6 16h16v1h-16z"/>
+    <path fill="#d5c4a1" d="M2 18h22v1h-22z"/>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">
+    <text x="55" y="18" font-size="13" fill="#ebdbb2">Bash</text>
+    <text x="55" y="90" font-size="11" fill="#98971a">Automation</text>
+  </g>
+  <rect x="15" y="101" width="80" height="3.2" rx="1" fill="#fabd26"/>
+</svg>

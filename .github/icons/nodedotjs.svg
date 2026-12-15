@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="110" viewBox="0 0 110 110" role="img">
+  <title>Node.js</title>
+  <desc>JS Runtime</desc>
+  <rect x="0.5" y="0.5" width="109" height="109" rx="4.5" fill="#282828" stroke="#e1e4e8"/>
+  <g transform="translate(3 3) scale(.78 .92)">
+    <g fill="#689d6a">
+      <path d="M25 73C16 69 10 60 10 47C12 60 17 68 25 73Z"/>
+      <path d="M11 55Q5 52 6 45Q12 49 11 55ZM13 61Q6 59 5 53Q12 54 13 61ZM17 67Q10 67 7 61Q14 61 17 67ZM23 72Q15 73 11 68Q18 66 23 72ZM31 75Q24 79 18 74Q25 71 31 75Z"/>
+      <path d="M12 55Q10 48 15 44Q17 50 12 55ZM15 62Q12 55 18 51Q19 58 15 62ZM19 67Q15 61 20 57Q23 62 19 67ZM25 71Q19 67 23 62Q27 65 25 71ZM32 74Q25 72 28 66Q32 69 32 74Z"/>
+    </g>
+  </g>
+  <g transform="translate(110 0) scale(-1 1)">
+    <g transform="translate(3 3) scale(.78 .92)">
+      <g fill="#689d6a">
+        <path d="M25 73C16 69 10 60 10 47C12 60 17 68 25 73Z"/>
+        <path d="M11 55Q5 52 6 45Q12 49 11 55ZM13 61Q6 59 5 53Q12 54 13 61ZM17 67Q10 67 7 61Q14 61 17 67ZM23 72Q15 73 11 68Q18 66 23 72ZM31 75Q24 79 18 74Q25 71 31 75Z"/>
+        <path d="M12 55Q10 48 15 44Q17 50 12 55ZM15 62Q12 55 18 51Q19 58 15 62ZM19 67Q15 61 20 57Q23 62 19 67ZM25 71Q19 67 23 62Q27 65 25 71ZM32 74Q25 72 28 66Q32 69 32 74Z"/>
+      </g>
+    </g>
+  </g>
+  <path transform="translate(19 37)" fill="#fabd2f" d="M-1-4H1V-2H2V-1H4V1H2V2H1V4H-1V2H-2V1H-4V-1H-2V-2H-1Z"/>
+  <path transform="translate(91 33)" fill="#fabd2f" d="M-1-4H1V-2H2V-1H4V1H2V2H1V4H-1V2H-2V1H-4V-1H-2V-2H-1Z"/>
+  <g id="nodedotjs-icon" transform="translate(27 21) scale(2)" shape-rendering="crispEdges">
+    <path fill="#1d2021" d="M12 1h4v1h-4zM10 2h2v1h-2zM16 2h2v1h-2zM8 3h2v1h-2zM18 3h2v1h-2zM6 4h2v1h-2zM20 4h2v1h-2zM4 5h2v1h-2zM22 5h2v1h-2zM3 6h1v1h-1zM24 6h1v1h-1zM2 7h1v14h-1zM25 7h1v14h-1zM3 21h1v1h-1zM24 21h1v1h-1zM4 22h2v1h-2zM22 22h2v1h-2zM6 23h2v1h-2zM20 23h2v1h-2zM8 24h2v1h-2zM18 24h2v1h-2zM10 25h2v1h-2zM16 25h2v1h-2zM12 26h4v1h-4z"/>
+    <path fill="#f3f4cb" d="M12 2h2v1h-2zM10 3h2v1h-2zM8 4h2v1h-2zM6 5h2v1h-2zM10 5h3v1h-3zM4 6h2v1h-2zM8 6h2v1h-2zM3 7h2v1h-2z"/>
+    <path fill="#c0e0a6" d="M14 2h2v1h-2zM12 3h6v1h-6zM18 4h2v1h-2zM20 5h2v1h-2zM22 6h2v1h-2zM7 7h1v1h-1zM3 8h1v8h-1z"/>
+    <path fill="#91c56c" d="M10 4h2v1h-2zM8 5h2v1h-2zM13 5h5v1h-5zM6 6h2v1h-2zM10 6h10v1h-10zM5 7h2v1h-2zM8 7h13v1h-13zM5 8h18v1h-18zM5 9h3v2h-3zM13 9h2v1h-2zM20 9h3v1h-3zM13 10h1v1h-1zM21 10h2v1h-2zM3 16h1v2h-1z"/>
+    <path fill="#adcf82" d="M12 4h4v1h-4z"/>
+    <path fill="#75a856" d="M16 4h2v1h-2zM18 5h2v1h-2zM20 6h2v1h-2zM21 7h3v1h-3zM4 8h1v8h-1zM4 16h2v2h-2zM12 16h2v2h-2zM21 16h2v2h-2zM5 18h2v1h-2zM11 18h4v1h-4zM20 18h1v1h-1zM6 19h14v1h-14zM8 20h10v1h-10zM10 21h6v1h-6zM12 22h2v1h-2z"/>
+    <path fill="#5c8849" d="M24 7h1v1h-1zM23 8h1v10h-1zM3 18h2v1h-2zM21 18h2v1h-2zM4 19h2v1h-2zM20 19h2v1h-2zM6 20h2v1h-2zM18 20h2v1h-2zM8 21h2v1h-2zM16 21h2v1h-2zM10 22h2v1h-2zM14 22h2v1h-2z"/>
+    <path fill="#416b46" d="M24 8h1v10h-1zM23 18h2v1h-2zM3 19h1v1h-1zM22 19h3v1h-3zM3 20h3v1h-3zM20 20h5v1h-5zM7 21h1v1h-1zM18 21h2v1h-2zM9 22h1v1h-1zM16 22h2v1h-2zM11 23h5v1h-5z"/>
+    <path fill="#253225" d="M8 9h5v2h-5zM15 9h5v1h-5zM14 10h7v1h-7zM10 11h2v5h-2zM14 11h2v1h-2zM19 11h2v1h-2zM14 12h3v1h-3zM15 13h5v1h-5zM18 14h3v1h-3zM6 15h2v1h-2zM14 15h2v1h-2zM19 15h2v1h-2zM6 16h6v1h-6zM14 16h7v1h-7zM7 17h4v1h-4zM15 17h5v1h-5z"/>
+    <path fill="#88b45f" d="M5 11h3v1h-3zM13 11h1v1h-1zM21 11h2v2h-2zM5 12h5v3h-5zM12 12h2v2h-2zM17 12h2v1h-2zM20 13h3v1h-3zM12 14h3v1h-3zM21 14h2v2h-2zM5 15h1v1h-1zM8 15h2v1h-2zM12 15h2v1h-2zM16 15h2v1h-2z"/>
+    <path fill="#b8d990" d="M8 11h2v1h-2zM12 11h1v1h-1zM16 11h3v1h-3zM19 12h2v1h-2zM14 13h1v1h-1zM15 14h3v1h-3zM18 15h1v1h-1zM6 17h1v1h-1zM11 17h1v1h-1zM14 17h1v1h-1zM20 17h1v1h-1zM7 18h4v1h-4zM15 18h5v1h-5z"/>
+    <path fill="#35543a" d="M4 21h3v1h-3zM20 21h4v1h-4zM6 22h3v1h-3zM18 22h4v1h-4zM8 23h3v1h-3zM16 23h4v1h-4zM10 24h8v1h-8zM12 25h4v1h-4z"/>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="bold">
+    <text x="55" y="18" font-size="13" fill="#ebdbb2">Node.js</text>
+    <text x="55" y="90" font-size="11" fill="#98971a">JS Runtime</text>
+  </g>
+  <rect x="15" y="101" width="80" height="3.2" rx="1" fill="#fabd26"/>
+</svg>
