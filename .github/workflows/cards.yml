@@ -1,4 +1,4 @@
-# https://github.com/marketplace/actions/github-readme-stats-action?version=v1.1.0
+# https://github.com/marketplace/actions/github-readme-stats-action?version=v1.3.2
 
 name: Update README cards
 
@@ -24,7 +24,7 @@ jobs:
           ref: ${{ github.ref }}
 
       - name: Generate stats card
-        uses:  soulteary/github-readme-stats-action@4591ae293d27995fd258b4ec253a7311cb2522b4 # v1.3.0
+        uses:  soulteary/github-readme-stats-action@8a1dafbac4cb971afb46b3e27e7d2ff0fc0f132c # v1.3.2
         with:
           card: stats
           options: username=${{ github.repository_owner }}&theme=gruvbox&show_icons=true&cache_seconds=7200&hide=prs,issues
@@ -32,7 +32,7 @@ jobs:
           token: ${{ secrets.STATS_TOKEN }}
 
       - name: Generate trophy card
-        uses: soulteary/github-profile-trophy-action@125fa2a58eb7feac88ee09c9fd4acad45c7c6987 # v1.3.0
+        uses: soulteary/github-profile-trophy-action@6d0a3edef83cfc7919841734847df50f318711f4 # v1.3.2
         with:
           options: 'username=${{ github.repository_owner }}&theme=gruvbox&column=7&margin-w=15&margin-h=15&title=AllSuperRank,MultiLanguage,Stars,Commits,Follower,Issues,PullRequest&show_icons=true'
           path: .github/profile/generated/trophy.svg
